@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profile</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #0e649e;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(109, 40, 9, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eeeeee;
+            padding-bottom: 20px;
+        }
+
+       
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: 1px solid #0b3397;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0ea0b6;
+            color: hsl(0, 0%, 100%);
+        }
+
+       
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        code {
+            background: #f1f1f1;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+     </style>
+
+</head>
+<body>
+    <header>
+        <h1>RESUME</h1>
+    <nav>
+        <a href="#education" style="color: #12567b; margin-right: 15px;">Educational Qualification</a>
+        <a href="#projects" style="color: #165196; margin-right: 15px;">Projects</a>
+        <a href="#skills" style="color: #053c6b; margin-right: 15px;">Skills</a>
+        <a href="#enquiry" style="color: #0b5074;">Enquiry Form</a>
+    </nav>
+    </header>
+    <main>
+        <section id="education">
+            <h2>Educational Qualification</h2>
+            <p>
+                The details of my educational qualifications are provided below.
+            </p>
+            <table>
+                <caption>Educational Qualifications</caption>
+                <thead>
+                <tr>
+                    <th>Degree</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Percentage</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>BTech in computer science</td>
+                    <td>K L University</td>
+                    <td>2025-2029</td>
+                    <td>90%</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Sri Chaitanya Junior College</td>
+                    <td>2023-2025</td>
+                    <td>87%</td>
+                </tr>
+                <tr>
+                    <td>SSC</td>
+                    <td>Narayana</td>
+                    <td>2023</td>
+                    <td>95%</td>
+                </tr>
+                </tbody>
+            </table>
+            </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <p>
+                Below are some of the projects I have successfully completed.
+            </p>
+            <h3>Project 1 - I completed my Data structures project Hashing</h3>
+            <p>
+               In this project I Developed a Hash-Based Inventory Management System using c language . Going through this project, I gained hands-on experience in implementing hash tables.
+            </p>
+            <h4>Project 2 - . Student Management System</h4>
+            <p>
+                In this project I Developed a Student Management System using C language. This project allowed me to apply my knowledge of data structures and algorithms to create a functional application.
+            <p>
+                <strong>Technologies Used:</strong>
+                 Data Structures, C, HTML.
+            </p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>
+                I have acquired a diverse set of skills through my academic and project experiences. Below are some of the key skills I possess:
+            <p>
+            <ul>
+                <li>Programming Languages: C, Java, Python</li>
+                <li>Web Development: HTML, CSS</li>
+                <li>Data Structures</li>
+                <li>Version Control: Git and GitHub</li>
+                <li>Communication and Teamwork</li>
+            </ul>
+        </section>
+        <section id="enquiry">
+            <h2>Enquiry Form</h2>
+            <p>
+                If you have any questions or would like to get in touch, please fill out the form below. I will respond to your enquiry as soon as possible.
+            </p>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
+        
+       

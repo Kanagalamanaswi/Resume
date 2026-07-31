@@ -1,0 +1,46 @@
+main {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #8a4f17;
+            padding-bottom: 20px;
+        }
+
+       
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            border: 1px solid #330b97;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #001eff;
+            color: hsl(0, 85%, 32%);
+        }
+
+       
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        code {
+            background: #b3c0ca;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
